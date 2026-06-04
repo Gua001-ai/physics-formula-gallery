@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>高中物理公式星空馆｜高中物理公式与物理学家介绍</title>
+  <meta name="description" content="高中物理公式星空馆是一个静态教学网站，整理运动学、牛顿力学、功和能、电学、电磁感应等常用公式，并介绍牛顿、爱因斯坦、麦克斯韦和法拉第。">
+  <meta name="theme-color" content="#07111f">
+  <link rel="canonical" href="https://www.example.com/">
+  <meta property="og:title" content="高中物理公式星空馆｜高中物理公式与物理学家介绍">
+  <meta property="og:description" content="整理高中物理常用公式，并介绍牛顿、爱因斯坦、麦克斯韦和法拉第等物理学家。">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.example.com/">
+  <meta property="og:site_name" content="高中物理公式星空馆">
+  <meta property="og:locale" content="zh_CN">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="star-field" aria-hidden="true"></div>
+  <div class="cosmic-glow" aria-hidden="true"></div>
+
+  <header class="hero" id="top">
+    <nav class="site-nav" aria-label="主导航">
+      <span class="brand">Physics Orbit</span>
+      <a href="#formulas">公式馆</a>
+      <a href="#scientists">星空长廊</a>
+    </nav>
+
+    <section class="hero-content">
+      <p class="eyebrow">高中物理 · 公式速览</p>
+      <h1>高中物理公式星空馆</h1>
+      <p class="subtitle">用简洁的公式理解力、能量、电磁与宇宙</p>
+      <a class="hero-button" href="#formulas">开始学习</a>
+    </section>
+  </header>
+
+  <main>
+    <section class="section formulas-section" id="formulas">
+      <div class="section-heading">
+        <p class="eyebrow">Formula Gallery</p>
+        <h2>公式卡片区</h2>
+        <p>按知识板块筛选，快速回忆公式适用场景与物理量含义。</p>
+      </div>
+
+      <div class="filter-bar" aria-label="公式分类筛选">
+        <button class="filter-button active" data-filter="all" type="button">全部</button>
+        <button class="filter-button" data-filter="mechanics" type="button">力学</button>
+        <button class="filter-button" data-filter="energy" type="button">功和能</button>
+        <button class="filter-button" data-filter="electricity" type="button">电学</button>
+        <button class="filter-button" data-filter="induction" type="button">电磁感应</button>
+      </div>
+
+      <div class="formula-grid">
+        <article class="formula-card" data-category="mechanics">
+          <span class="tag">运动学</span>
+          <h3>速度时间公式</h3>
+          <p class="formula">v = v<sub>0</sub> + at</p>
+          <p class="meaning">v：末速度；v<sub>0</sub>：初速度；a：加速度；t：时间</p>
+          <p class="explain">描述匀变速直线运动中速度随时间的线性变化。</p>
+        </article>
+
+        <article class="formula-card" data-category="mechanics">
+          <span class="tag">运动学</span>
+          <h3>位移时间公式</h3>
+          <p class="formula">x = v<sub>0</sub>t + 1/2at<sup>2</sup></p>
+          <p class="meaning">x：位移；v<sub>0</sub>：初速度；a：加速度；t：时间</p>
+          <p class="explain">用于计算匀变速直线运动在一段时间内的位移。</p>
+        </article>
+
+        <article class="formula-card" data-category="mechanics">
+          <span class="tag">运动学</span>
+          <h3>速度位移公式</h3>
+          <p class="formula">v<sup>2</sup> - v<sub>0</sub><sup>2</sup> = 2ax</p>
+          <p class="meaning">v：末速度；v<sub>0</sub>：初速度；a：加速度；x：位移</p>
+          <p class="explain">不直接涉及时间，适合已知位移求速度的问题。</p>
+        </article>
+
+        <article class="formula-card" data-category="mechanics">
+          <span class="tag">牛顿力学</span>
+          <h3>牛顿第二定律</h3>
+          <p class="formula">F = ma</p>
+          <p class="meaning">F：合外力；m：质量；a：加速度</p>
+          <p class="explain">连接力与运动状态变化，是高中力学的核心公式。</p>
+        </article>
+
+        <article class="formula-card" data-category="mechanics">
+          <span class="tag">牛顿力学</span>
+          <h3>重力公式</h3>
+          <p class="formula">G = mg</p>
+          <p class="meaning">G：重力；m：质量；g：重力加速度</p>
+          <p class="explain">表示地球附近物体所受重力大小。</p>
+        </article>
+
+        <article class="formula-card" data-category="mechanics">
+          <span class="tag">牛顿力学</span>
+          <h3>滑动摩擦力</h3>
+          <p class="formula">f = μN</p>
+          <p class="meaning">f：摩擦力；μ：动摩擦因数；N：支持力</p>
+          <p class="explain">描述接触面间滑动摩擦力与正压力的关系。</p>
+        </article>
+
+        <article class="formula-card" data-category="energy">
+          <span class="tag">功和能</span>
+          <h3>恒力做功</h3>
+          <p class="formula">W = Fs cosθ</p>
+          <p class="meaning">W：功；F：力；s：位移；θ：力与位移夹角</p>
+          <p class="explain">只有力在位移方向上的分量会对物体做功。</p>
+        </article>
+
+        <article class="formula-card" data-category="energy">
+          <span class="tag">功和能</span>
+          <h3>动能公式</h3>
+          <p class="formula">E<sub>k</sub> = 1/2mv<sup>2</sup></p>
+          <p class="meaning">E<sub>k</sub>：动能；m：质量；v：速度</p>
+          <p class="explain">速度越大，物体具有的动能按平方关系增大。</p>
+        </article>
+
+        <article class="formula-card" data-category="energy">
+          <span class="tag">功和能</span>
+          <h3>重力势能</h3>
+          <p class="formula">E<sub>p</sub> = mgh</p>
+          <p class="meaning">E<sub>p</sub>：重力势能；m：质量；g：重力加速度；h：高度</p>
+          <p class="explain">表示物体因位置高度而储存的能量。</p>
+        </article>
+
+        <article class="formula-card" data-category="energy">
+          <span class="tag">功和能</span>
+          <h3>功率公式</h3>
+          <p class="formula">P = W/t</p>
+          <p class="meaning">P：功率；W：功；t：时间</p>
+          <p class="explain">反映做功快慢，时间越短功率通常越大。</p>
+        </article>
+
+        <article class="formula-card" data-category="mechanics">
+          <span class="tag">圆周运动</span>
+          <h3>向心加速度</h3>
+          <p class="formula">a = v<sup>2</sup>/r</p>
+          <p class="meaning">a：向心加速度；v：线速度；r：圆周半径</p>
+          <p class="explain">速度方向不断改变时，物体需要指向圆心的加速度。</p>
+        </article>
+
+        <article class="formula-card" data-category="mechanics">
+          <span class="tag">万有引力</span>
+          <h3>万有引力定律</h3>
+          <p class="formula">F = GmM/r<sup>2</sup></p>
+          <p class="meaning">F：引力；G：引力常量；m、M：两物体质量；r：距离</p>
+          <p class="explain">揭示天体与普通物体之间都存在相互吸引。</p>
+        </article>
+
+        <article class="formula-card" data-category="electricity">
+          <span class="tag">电学</span>
+          <h3>欧姆定律</h3>
+          <p class="formula">I = U/R</p>
+          <p class="meaning">I：电流；U：电压；R：电阻</p>
+          <p class="explain">描述一段导体中电流、电压和电阻的关系。</p>
+        </article>
+
+        <article class="formula-card" data-category="electricity">
+          <span class="tag">电学</span>
+          <h3>电功率</h3>
+          <p class="formula">P = UI</p>
+          <p class="meaning">P：电功率；U：电压；I：电流</p>
+          <p class="explain">表示电路元件消耗或转化电能的快慢。</p>
+        </article>
+
+        <article class="formula-card" data-category="electricity">
+          <span class="tag">电学</span>
+          <h3>电荷量</h3>
+          <p class="formula">Q = It</p>
+          <p class="meaning">Q：电荷量；I：电流；t：通电时间</p>
+          <p class="explain">电流稳定时，通过截面的电荷量与时间成正比。</p>
+        </article>
+
+        <article class="formula-card" data-category="induction">
+          <span class="tag">电磁感应</span>
+          <h3>动生电动势</h3>
+          <p class="formula">E = BLv</p>
+          <p class="meaning">E：感应电动势；B：磁感应强度；L：导体长度；v：速度</p>
+          <p class="explain">导体切割磁感线时会产生感应电动势。</p>
+        </article>
+
+        <article class="formula-card" data-category="induction">
+          <span class="tag">电磁感应</span>
+          <h3>磁通量</h3>
+          <p class="formula">Φ = BS</p>
+          <p class="meaning">Φ：磁通量；B：磁感应强度；S：垂直磁场的面积</p>
+          <p class="explain">表示穿过某一面积的磁场多少，是电磁感应的重要量。</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section scientists-section" id="scientists">
+      <div class="section-heading">
+        <p class="eyebrow">Scientist Corridor</p>
+        <h2>物理学家星空长廊</h2>
+        <p>从经典力学到电磁理论，这些名字照亮了高中物理的许多章节。</p>
+      </div>
+
+      <div class="scientist-grid">
+        <article class="scientist-card">
+          <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Kneller%20Isaac%20Newton.jpg" alt="牛顿肖像" loading="lazy">
+          <div>
+            <h3>牛顿</h3>
+            <p>建立经典力学体系，提出运动定律与万有引力定律。</p>
+            <span>关联：力学、圆周运动、万有引力</span>
+          </div>
+        </article>
+
+        <article class="scientist-card">
+          <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Albert%20Einstein%201921.jpg" alt="爱因斯坦肖像" loading="lazy">
+          <div>
+            <h3>爱因斯坦</h3>
+            <p>提出相对论，并对光电效应等现代物理问题作出重要贡献。</p>
+            <span>关联：能量观念、近代物理、宇宙视野</span>
+          </div>
+        </article>
+
+        <article class="scientist-card">
+          <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Portrait%20of%20James%20Clerk%20Maxwell%20%281831-1879%29%2C%20Physicist%20%282551826378%29.jpg" alt="麦克斯韦肖像" loading="lazy">
+          <div>
+            <h3>麦克斯韦</h3>
+            <p>统一电、磁与光的理论，是经典电磁学的关键人物。</p>
+            <span>关联：电磁场、电磁波、电磁学</span>
+          </div>
+        </article>
+
+        <article class="scientist-card">
+          <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Portrait%20of%20Michael%20Faraday%20MET%20DP829484.jpg" alt="法拉第肖像" loading="lazy">
+          <div>
+            <h3>法拉第</h3>
+            <p>发现电磁感应现象，奠定发电机和变压器的实验基础。</p>
+            <span>关联：电磁感应、磁通量、感应电动势</span>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>图片来源：Wikimedia Commons，使用公开可访问文件外链。</p>
+    <p>
+      <a href="https://commons.wikimedia.org/wiki/File:Kneller_Isaac_Newton.jpg">牛顿</a>
+      <a href="https://commons.wikimedia.org/wiki/File:Albert_Einstein_1921.jpg">爱因斯坦</a>
+      <a href="https://commons.wikimedia.org/wiki/File:Portrait_of_James_Clerk_Maxwell_(1831-1879),_Physicist_(2551826378).jpg">麦克斯韦</a>
+      <a href="https://commons.wikimedia.org/wiki/File:Portrait_of_Michael_Faraday_MET_DP829484.jpg">法拉第</a>
+    </p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

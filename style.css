@@ -1,0 +1,391 @@
+/* 基础变量：集中控制星空馆的色彩与尺寸。 */
+:root {
+  --bg-deep: #07111f;
+  --bg-mid: #0d1b34;
+  --text: #eef6ff;
+  --muted: #a9bbd3;
+  --line: rgba(255, 255, 255, 0.16);
+  --glass: rgba(11, 25, 48, 0.66);
+  --glass-strong: rgba(17, 37, 70, 0.82);
+  --cyan: #69e8ff;
+  --gold: #ffd166;
+  --violet: #9d8cff;
+  --shadow: 0 18px 46px rgba(0, 0, 0, 0.35);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  color: var(--text);
+  font-family: "Microsoft YaHei", "PingFang SC", "Noto Sans SC", Arial, sans-serif;
+  line-height: 1.6;
+  background:
+    radial-gradient(circle at 20% 18%, rgba(105, 232, 255, 0.18), transparent 30%),
+    radial-gradient(circle at 78% 8%, rgba(255, 209, 102, 0.14), transparent 28%),
+    radial-gradient(circle at 52% 82%, rgba(157, 140, 255, 0.16), transparent 32%),
+    linear-gradient(140deg, var(--bg-deep), var(--bg-mid) 52%, #050915);
+  overflow-x: hidden;
+}
+
+body::before {
+  /* 用多层径向渐变模拟远处星点，保持纯 CSS 和轻量。 */
+  position: fixed;
+  inset: 0;
+  z-index: -3;
+  content: "";
+  background-image:
+    radial-gradient(circle, rgba(255, 255, 255, 0.92) 0 1px, transparent 1.5px),
+    radial-gradient(circle, rgba(105, 232, 255, 0.62) 0 1px, transparent 1.8px),
+    radial-gradient(circle, rgba(255, 209, 102, 0.7) 0 1px, transparent 1.7px);
+  background-position: 0 0, 42px 68px, 98px 28px;
+  background-size: 140px 140px, 210px 210px, 260px 260px;
+  opacity: 0.5;
+}
+
+a {
+  color: inherit;
+}
+
+.star-field {
+  position: fixed;
+  inset: 0;
+  z-index: -2;
+  pointer-events: none;
+  background:
+    linear-gradient(115deg, transparent 0 42%, rgba(255, 255, 255, 0.08) 43%, transparent 44% 100%),
+    linear-gradient(165deg, transparent 0 58%, rgba(105, 232, 255, 0.06) 59%, transparent 60% 100%);
+  opacity: 0.55;
+}
+
+.cosmic-glow {
+  position: fixed;
+  inset: auto -12rem -18rem auto;
+  z-index: -1;
+  width: 34rem;
+  height: 34rem;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(105, 232, 255, 0.24), transparent 66%);
+  filter: blur(14px);
+  pointer-events: none;
+}
+
+.hero {
+  min-height: 82vh;
+  padding: 1.2rem clamp(1rem, 4vw, 4rem) 4rem;
+  display: flex;
+  flex-direction: column;
+}
+
+.site-nav {
+  width: min(1120px, 100%);
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.9rem 0;
+  color: var(--muted);
+}
+
+.site-nav .brand {
+  margin-right: auto;
+  color: var(--text);
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
+
+.site-nav a {
+  text-decoration: none;
+  font-size: 0.94rem;
+  transition: color 180ms ease;
+}
+
+.site-nav a:hover {
+  color: var(--cyan);
+}
+
+.hero-content {
+  width: min(1120px, 100%);
+  margin: auto;
+  padding-block: 6rem 4rem;
+}
+
+.eyebrow {
+  margin: 0 0 0.7rem;
+  color: var(--cyan);
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin-top: 0;
+}
+
+h1 {
+  max-width: 10em;
+  margin-bottom: 1.1rem;
+  font-size: clamp(3rem, 8vw, 6.8rem);
+  line-height: 1.02;
+  text-shadow: 0 0 34px rgba(105, 232, 255, 0.28);
+}
+
+.subtitle {
+  max-width: 42rem;
+  margin-bottom: 2rem;
+  color: #d4e3f6;
+  font-size: clamp(1.1rem, 2.4vw, 1.45rem);
+}
+
+.hero-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 3rem;
+  padding: 0 1.25rem;
+  border: 1px solid rgba(105, 232, 255, 0.55);
+  border-radius: 999px;
+  color: #03111a;
+  background: linear-gradient(135deg, var(--cyan), #f9f7a5);
+  box-shadow: 0 0 28px rgba(105, 232, 255, 0.28);
+  font-weight: 800;
+  text-decoration: none;
+  transition: transform 180ms ease, box-shadow 180ms ease;
+}
+
+.hero-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 0 34px rgba(105, 232, 255, 0.42);
+}
+
+.section {
+  width: min(1120px, calc(100% - 2rem));
+  margin: 0 auto;
+  padding: 4.5rem 0;
+}
+
+.section-heading {
+  max-width: 44rem;
+  margin-bottom: 1.5rem;
+}
+
+.section-heading h2 {
+  margin-bottom: 0.7rem;
+  font-size: clamp(2rem, 4vw, 3.2rem);
+}
+
+.section-heading p:last-child {
+  color: var(--muted);
+}
+
+.filter-bar {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.7rem;
+  padding: 0.85rem 0;
+  backdrop-filter: blur(14px);
+}
+
+.filter-button {
+  min-height: 2.55rem;
+  padding: 0 1rem;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  color: var(--text);
+  background: rgba(255, 255, 255, 0.06);
+  cursor: pointer;
+  transition: transform 160ms ease, border-color 160ms ease, background 160ms ease;
+}
+
+.filter-button:hover,
+.filter-button.active {
+  transform: translateY(-1px);
+  border-color: rgba(105, 232, 255, 0.72);
+  background: rgba(105, 232, 255, 0.15);
+}
+
+.formula-grid,
+.scientist-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.formula-card,
+.scientist-card {
+  border: 1px solid var(--line);
+  background: linear-gradient(145deg, var(--glass), rgba(255, 255, 255, 0.05));
+  box-shadow: var(--shadow);
+  backdrop-filter: blur(18px);
+}
+
+.formula-card {
+  min-height: 17rem;
+  padding: 1.15rem;
+  border-radius: 8px;
+  transition: transform 180ms ease, border-color 180ms ease, box-shadow 180ms ease;
+}
+
+.formula-card:hover {
+  transform: translateY(-7px);
+  border-color: rgba(105, 232, 255, 0.58);
+  box-shadow: 0 22px 50px rgba(0, 0, 0, 0.42), 0 0 24px rgba(105, 232, 255, 0.16);
+}
+
+.formula-card.is-hidden {
+  display: none;
+}
+
+.tag {
+  display: inline-flex;
+  margin-bottom: 0.9rem;
+  padding: 0.22rem 0.55rem;
+  border: 1px solid rgba(255, 209, 102, 0.32);
+  border-radius: 999px;
+  color: var(--gold);
+  background: rgba(255, 209, 102, 0.08);
+  font-size: 0.78rem;
+}
+
+.formula-card h3 {
+  margin-bottom: 0.6rem;
+  font-size: 1.1rem;
+}
+
+.formula {
+  margin-bottom: 0.8rem;
+  color: #ffffff;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(1.55rem, 2.4vw, 2.05rem);
+  line-height: 1.25;
+  text-shadow: 0 0 18px rgba(105, 232, 255, 0.25);
+}
+
+.meaning {
+  margin-bottom: 0.65rem;
+  color: #c6d8ed;
+  font-size: 0.94rem;
+}
+
+.explain {
+  margin-bottom: 0;
+  color: var(--muted);
+  font-size: 0.94rem;
+}
+
+.scientists-section {
+  padding-top: 3rem;
+}
+
+.scientist-grid {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.scientist-card {
+  overflow: hidden;
+  border-radius: 8px;
+}
+
+.scientist-card img {
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  display: block;
+  object-fit: cover;
+  background: var(--glass-strong);
+  filter: saturate(0.92) contrast(1.05);
+}
+
+.scientist-card div {
+  padding: 1rem;
+}
+
+.scientist-card h3 {
+  margin-bottom: 0.45rem;
+  font-size: 1.25rem;
+}
+
+.scientist-card p {
+  color: #cfdded;
+  font-size: 0.94rem;
+}
+
+.scientist-card span {
+  display: block;
+  color: var(--gold);
+  font-size: 0.86rem;
+}
+
+.site-footer {
+  width: min(1120px, calc(100% - 2rem));
+  margin: 0 auto;
+  padding: 2.5rem 0 3.5rem;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.site-footer a {
+  margin-right: 0.85rem;
+  color: var(--cyan);
+  text-decoration: none;
+}
+
+.site-footer a:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 920px) {
+  .formula-grid,
+  .scientist-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 640px) {
+  .hero {
+    min-height: 78vh;
+  }
+
+  .site-nav {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .site-nav .brand {
+    margin-right: 0;
+  }
+
+  .hero-content {
+    padding-block: 4rem 2rem;
+  }
+
+  .filter-bar {
+    position: static;
+  }
+
+  .filter-button {
+    flex: 1 1 auto;
+  }
+
+  .formula-grid,
+  .scientist-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .formula-card {
+    min-height: auto;
+  }
+}
